@@ -1,0 +1,15 @@
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\bin\Debug\net9.0\SmartHomeLib.exe
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\bin\Debug\net9.0\SmartHomeLib.deps.json
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\bin\Debug\net9.0\SmartHomeLib.runtimeconfig.json
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\bin\Debug\net9.0\SmartHomeLib.dll
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\bin\Debug\net9.0\SmartHomeLib.pdb
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.AssemblyInfoInputs.cache
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.AssemblyInfo.cs
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.csproj.CoreCompileInputs.cache
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.sourcelink.json
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.dll
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\refint\SmartHomeLib.dll
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.pdb
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\SmartHomeLib.genruntimeconfig.cache
+C:\Users\LGA21\Documents\GitHub\LemuelBankOOP\Smart_Home_Controller_Classes_Solution\Smart_Home_Controller_Classes\obj\Debug\net9.0\ref\SmartHomeLib.dll
